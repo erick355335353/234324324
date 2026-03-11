@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Plataforma EduTech - Cadastro</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+}
+
+/* CONTAINER */
+
+.container{
+background:white;
+width:90%;
+max-width:600px;
+margin:40px auto;
+padding:30px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* TITULOS */
+
+h1{
+text-align:center;
+color:#333;
+}
+
+h2{
+color:#444;
+margin-top:30px;
+}
+
+/* INPUTS */
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #ccc;
+font-size:15px;
+}
+
+/* BOTÃO */
+
+button{
+width:100%;
+padding:14px;
+background:#4facfe;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:#009efd;
+}
+
+/* LINK */
+
+.link{
+color:#009efd;
+cursor:pointer;
+font-weight:bold;
+}
+
+/* TABELA */
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+th{
+background:#4facfe;
+color:white;
+}
+
+table,th,td{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+
+/* RODAPÉ */
+
+footer{
+text-align:center;
+margin-top:20px;
+color:#666;
+font-size:14px;
+}
+
+/* SUB PAGINA */
+
+#politica{
+display:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+
+<!-- FORMULÁRIO -->
+
+<div class="container" id="formulario">
+
+<h1>Cadastro na Plataforma EduTech</h1>
+
+<p style="text-align:center">
+Sistema educacional para cursos e eventos online.
+</p>
+
+<form onsubmit="return validarFormulario()">
+
+<input type="text" placeholder="Nome completo" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Telefone" required>
+
+<input type="password" placeholder="Senha" required>
+
+<label>
+
+<input type="checkbox" id="aceite">
+
+Li e aceito a 
+<span class="link" onclick="abrirPolitica()">Política de Privacidade</span>
+
+</label>
+
+<br><br>
+
+<button type="submit">Criar Conta</button>
+
+</form>
+
+<footer>
+
+© 2026 Plataforma EduTech
+
+</footer>
+
+</div>
+
+
+
+<!-- POLÍTICA -->
+
+<div class="container" id="politica">
+
+<h1>Política de Privacidade</h1>
+
+<p>
+
+Esta Política de Privacidade descreve como coletamos, utilizamos e protegemos
+as informações pessoais dos usuários da Plataforma EduTech.
+
+Nos comprometemos a proteger os dados de acordo com a
+Lei Geral de Proteção de Dados (LGPD - Lei nº 13.709/2018).
+
+</p>
+
+
+
+<h2>1. Dados Coletados</h2>
+
+<table>
+
+<tr>
+<th>Tipo de Dado</th>
+<th>Obrigatório</th>
+<th>Finalidade</th>
+<th>Armazenamento</th>
+</tr>
+
+<tr>
+<td>Nome</td>
+<td>Sim</td>
+<td>Identificação do usuário</td>
+<td>Banco de dados seguro</td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td>Sim</td>
+<td>Login e comunicação</td>
+<td>Banco de dados</td>
+</tr>
+
+<tr>
+<td>Telefone</td>
+<td>Opcional</td>
+<td>Contato e suporte</td>
+<td>Banco de dados</td>
+</tr>
+
+<tr>
+<td>Senha</td>
+<td>Sim</td>
+<td>Autenticação do usuário</td>
+<td>Criptografada</td>
+</tr>
+
+<tr>
+<td>IP</td>
+<td>Automático</td>
+<td>Segurança da aplicação</td>
+<td>Logs do servidor</td>
+</tr>
+
+<tr>
+<td>Cookies</td>
+<td>Automático</td>
+<td>Experiência de navegação</td>
+<td>Navegador do usuário</td>
+</tr>
+
+</table>
+
+
+
+<h2>2. Finalidade do Uso</h2>
+
+<p>
+
+Os dados coletados são utilizados para:
+
+• Criar contas de usuário  
+• Permitir acesso aos cursos  
+• Melhorar a experiência de navegação  
+• Garantir segurança da plataforma  
+• Enviar comunicações importantes
+
+</p>
+
+
+
+<h2>3. Compartilhamento de Dados</h2>
+
+<p>
+
+A Plataforma EduTech não vende nem compartilha dados pessoais
+com terceiros, exceto quando necessário para:
+
+• Cumprimento de obrigações legais  
+• Proteção contra fraudes  
+• Prestação de serviços essenciais da plataforma
+
+</p>
+
+
+
+<h2>4. Uso de Cookies</h2>
+
+<p>
+
+Cookies são utilizados para armazenar preferências do usuário,
+melhorar a navegação e analisar estatísticas de uso do site.
+
+O usuário pode desativar cookies nas configurações do navegador.
+
+</p>
+
+
+
+<h2>5. Segurança das Informações</h2>
+
+<p>
+
+Adotamos diversas medidas técnicas para proteger os dados dos usuários:
+
+• Criptografia de senhas  
+• Conexão segura HTTPS  
+• Controle de acesso aos dados  
+• Monitoramento contra acessos não autorizados
+
+</p>
+
+
+
+<h2>6. Direitos do Usuário</h2>
+
+<p>
+
+De acordo com a LGPD, o usuário possui direito de:
+
+• Acessar seus dados pessoais  
+• Corrigir informações incorretas  
+• Solicitar exclusão dos dados  
+• Solicitar portabilidade de dados  
+• Revogar consentimento de uso
+
+</p>
+
+
+
+<h2>7. Contato do Responsável</h2>
+
+<p>
+
+Caso tenha dúvidas sobre esta Política de Privacidade,
+entre em contato com o responsável pelo tratamento de dados:
+
+Email: suporte@edutech.com  
+Telefone: (45) 99999-9999
+
+</p>
+
+
+<br>
+
+<button onclick="voltar()">Voltar ao Cadastro</button>
+
+<footer>
+
+Última atualização: 2026
+
+</footer>
+
+</div>
+
+
+
+
+<script>
+
+function validarFormulario(){
+
+var aceite = document.getElementById("aceite");
+
+if(!aceite.checked){
+
+alert("Você precisa aceitar a Política de Privacidade para continuar.");
+
+return false;
+
+}
+
+alert("Cadastro realizado com sucesso!");
+
+return true;
+
+}
+
+function abrirPolitica(){
+
+document.getElementById("formulario").style.display="none";
+document.getElementById("politica").style.display="block";
+
+}
+
+function voltar(){
+
+document.getElementById("politica").style.display="none";
+document.getElementById("formulario").style.display="block";
+
+}
+
+</script>
+
+</body>
+</html>
